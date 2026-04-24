@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: spendsmart-chat-backend
+    env: node
+    plan: free
+    rootDir: render-backend
+    buildCommand: npm install
+    startCommand: npm start
+    autoDeploy: true
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false
